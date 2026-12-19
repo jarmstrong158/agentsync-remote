@@ -14,21 +14,23 @@
       "note": "DONE + MERGED. Plugin follow-up complete. (1) TEST-INSTALL caught a runtime load failure that `claude plugin validate` missed: plugin.json's explicit \"hooks\": \"./hooks/hooks.json\" double-loaded the auto-loaded standard hooks file ('Duplicate hooks file detected' -> Status: failed to load). Fix: removed the hooks field from plugin.json; the standard hooks/hooks.json auto-loads. Re-tested: Status enabled, `claude plugin details xylem` lists Skills (7), Hooks (2: SessionStart/SessionEnd), MCP servers (2: context-keeper-remote/agent-sync-remote). (2) Added DECISIONS.md mirroring xylem dec-001..dec-009 (newest first) as the human-readable sync target. Recorded xylem/dec-009 (lesson: validate checks manifest shape, not auto-load rules \u2014 always test-install). Shipped via PR #31, squash-merged to main (a1991a7). Install path re-verified end to end: `/plugin marketplace add jarmstrong158/xylem` then `/plugin install xylem@xylem-stack`. Board back to 0 active."
     },
     "jonny-desktop": {
-      "task": "Per-project synthesis-gap detector + supersession chain graph in the dashboard",
+      "task": "Add 4 uncommon xGlow trinkets to Gloam Garden and its training port",
       "touches": [
-        "cambium_server.py",
-        "xylem-dashboard/app.js",
-        "xylem-dashboard/index.html",
-        "xylem-dashboard/sw.js"
+        "gloam-garden/data/trinkets_all.json",
+        "gloam-garden/scripts/rules.gd",
+        "gloam-garden/scripts/main.gd",
+        "gloam-garden/tests/export_cases.gd",
+        "gloam-garden/tests/test_trinkets.gd",
+        "gloam-garden/README.md",
+        "gloam-garden-gym/gloam2/rules.py",
+        "gloam-garden-gym/gloam2/game.py"
       ],
       "requires": [],
-      "branch": "main",
-      "status": "done",
-      "updated_at": "2026-08-22T12:18:15.712927+00:00",
-      "instance": "45487305",
-      "note": "DONE + PUSHED. cambium c887538, xylem-dashboard 93c4d32, both verified on origin. (1) _synthesis_gaps: per-project split of active entries into cited-by-a-law / already-a-candidate / neither. The third bucket is the only one nothing else in the mesh reports, because the law tier's work list is law-centric and cannot see a project that never produced a law. 3 tests added, 112 pass. (2) New Synthesis view with a 'Draft a law from these N' button routing through the existing queue-and-approve path; new synthesis eval_kind in apply_queue files the entries IN FULL so judgement has the prose. (3) Chains view replaced with a layered DAG -- the old path-walker dropped merge edges silently; all 10 edges now drawn, 0 dropped, verified on the deployed URL at 375px and 961px. Two bugs caught pre-ship: the sweep would have closed synthesis requests on their first pass (dispatched on presence of an entries list rather than eval_kind), and three CSS tokens did not exist. Recorded cambium dec-020-d7ba. NEXT: vanguard is the one project with 10+ entries and no law -- its 21 entries are the obvious first draft.",
-      "changed_files": [],
-      "changed_files_repo": "jarmstrong158/agentsync-remote"
+      "branch": "",
+      "status": "in-progress",
+      "updated_at": "2026-12-19T00:32:17.166737+00:00",
+      "instance": "08c22e52",
+      "note": null
     }
   },
   "notes": [
